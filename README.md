@@ -24,3 +24,9 @@ To develop practical knowledge of email-based threats and understand how securit
 ## Disclaimer
 
 This repository contains general learning documentation only. It does not contain employer-owned source code, confidential information, internal configurations, proprietary data, or real email samples.
+
+## Documentation
+
+- [Project Overview](docs/project-overview.md)
+- [Architecture](docs/architecture.md)
+- [Technical Concepts](docs/technical-concepts.md)
